@@ -1,1 +1,1 @@
-Hi everyone! I’ve created my own launcher for Roblox called VodaLauncher, featuring a "liquid glass" aesthetic. It’s designed to be user-friendly and clutter-free. Currently, only version V1.0.0 is available, but updates and more features are coming soon!
+Hi everyone! I’ve created my own launcher for Roblox called VodaLauncher, featuring a "liquid glass" aesthetic. It’s designed to be user-friendly and clutter-free. Currently, only version V1.0.1 is available, but updates and more features are coming soon!
